@@ -1,0 +1,15 @@
+# Saltos de línea LF en el repositorio y en la copia de trabajo, en cualquier sistema
+# (sobrescribe core.autocrlf). Coincide con el endOfLine "lf" por defecto de Prettier.
+* text=auto eol=lf
+
+# Binarios: sin conversión de saltos de línea
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
+*.pdf binary
